@@ -1,5 +1,4 @@
 MDM - Retail Chain Database Management System
-
 1. Project Overview
 
 The MDM (Master Data Management) Retail Chain Database Management System is a relational database project developed using MySQL to organize and manage retail business information across multiple stores.
