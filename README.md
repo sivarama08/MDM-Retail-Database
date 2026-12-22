@@ -147,35 +147,3 @@ Sivarama Krishnan S
 B.Tech - Information Technology
 
 Areas of Interest: SQL, Data Analytics, Business Intelligence and Database Management.
-=======
-        <section id="author">
-          <h2>Author</h2>
-          <h3>Sivarama Krishnan S</h3>
-          <p class="muted">B.Tech · Information Technology</p>
-          <p><span class="status">Core database project completed</span></p>
-          <p class="muted">Project focus: SQL · Database Management · Retail Data</p>
-        </section>
-      </main>
-    </div>
-    <footer class="footer">MDM Retail Chain Database Management System · Built as a SQL learning and portfolio project</footer>
-  </div>
-  <script>
-    // Highlight the matching sidebar link while navigating the page.
-    const sections = [...document.querySelectorAll('main section[id], #overview')];
-    const links = [...document.querySelectorAll('aside a')];
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          links.forEach(link => {
-            const active = link.getAttribute('href') === '#' + entry.target.id;
-            link.style.background = active ? '#edf1ff' : '';
-            link.style.color = active ? '#3157d5' : '';
-          });
-        }
-      });
-    }, { rootMargin: '-20% 0px -65% 0px' });
-    sections.forEach(section => observer.observe(section));
-  </script>
-</body>
-</html>
->>>>>>> ae459748131693b035e51f9c838ee01cb7b7b5b0:README.html
